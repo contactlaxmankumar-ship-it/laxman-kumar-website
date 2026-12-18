@@ -1,0 +1,21 @@
+name: Daily website summary
+on:
+  schedule:
+    - cron: "30 3 * * *" # 09:00 Asia/Kolkata
+  workflow_dispatch:
+jobs:
+  send-summary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Send daily summary
+        run: node scripts/send-daily-summary.mjs
+        env:
+          CRON_SUPABASE_URL: ${{ secrets.CRON_SUPABASE_URL }}
+          CRON_SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.CRON_SUPABASE_SERVICE_ROLE_KEY }}
+          CRON_RESEND_API_KEY: ${{ secrets.CRON_RESEND_API_KEY }}
+          CRON_EMAIL_FROM: ${{ secrets.CRON_EMAIL_FROM }}
+          CRON_ADMIN_EMAIL: ${{ secrets.CRON_ADMIN_EMAIL }}

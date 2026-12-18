@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796471525296,
+      "tag": "0000_initial_laxman_kumar_platform",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796471595675,
+      "tag": "0001_storage_bucket_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796530913650,
+      "tag": "0002_secure_submission_validation",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796660644258,
+      "tag": "0003_admin_profiles_and_bootstrap",
+      "breakpoints": true
+    }
+  ]
+}
