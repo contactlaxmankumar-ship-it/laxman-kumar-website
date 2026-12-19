@@ -247,7 +247,9 @@ function Index() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
             <div>
               <p className="text-xs uppercase tracking-[0.26em] text-primary mb-2">Portfolio</p>
-              <h2 className="font-serif text-4xl sm:text-5xl font-medium text-foreground">My Work</h2>
+              <h2 className="font-serif text-4xl sm:text-5xl font-medium text-foreground">
+                My Work
+              </h2>
             </div>
             <Link
               to="/work"
@@ -272,7 +274,9 @@ function Index() {
                     <h3 className="font-serif text-2xl text-foreground group-hover:text-primary transition-colors">
                       {item.title}
                     </h3>
-                    <p className="text-sm text-muted-foreground leading-relaxed">{item.description}</p>
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      {item.description}
+                    </p>
                   </div>
                 </Link>
               );
@@ -285,7 +289,9 @@ function Index() {
       <section className="py-24 px-5 sm:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl mb-12 space-y-3">
-            <p className="text-xs uppercase tracking-[0.26em] text-primary">Speaking &amp; Sessions</p>
+            <p className="text-xs uppercase tracking-[0.26em] text-primary">
+              Speaking &amp; Sessions
+            </p>
             <h2 className="font-serif text-4xl sm:text-5xl font-medium text-foreground">
               Speaking Topics
             </h2>
@@ -368,7 +374,9 @@ function Index() {
                       <h3 className="font-serif text-2xl text-foreground group-hover:text-primary transition-colors">
                         {article.title}
                       </h3>
-                      <p className="text-sm text-muted-foreground line-clamp-3">{article.excerpt}</p>
+                      <p className="text-sm text-muted-foreground line-clamp-3">
+                        {article.excerpt}
+                      </p>
                     </div>
                     <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-primary">
                       Read More <ArrowRight className="w-3.5 h-3.5" />
@@ -394,7 +402,9 @@ function Index() {
         <div className="max-w-7xl mx-auto space-y-10">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
-              <p className="text-xs uppercase tracking-[0.26em] text-primary mb-2">Connect Online</p>
+              <p className="text-xs uppercase tracking-[0.26em] text-primary mb-2">
+                Connect Online
+              </p>
               <h2 className="font-serif text-4xl sm:text-5xl font-medium text-foreground">
                 Follow the Journey
               </h2>

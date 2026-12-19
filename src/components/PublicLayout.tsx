@@ -1,6 +1,16 @@
 import { useState, useEffect, type ReactNode } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Menu, X, ArrowUp, MessageCircle, Instagram, Linkedin, Youtube, Facebook, Mail } from "lucide-react";
+import {
+  Menu,
+  X,
+  ArrowUp,
+  MessageCircle,
+  Instagram,
+  Linkedin,
+  Youtube,
+  Facebook,
+  Mail,
+} from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { DEFAULT_INSIGHT_ROOM_LOGO_URL, VERIFIED_LINKS, useSiteSettings } from "@/lib/site-data";
 import { AnalyticsConsent } from "@/components/AnalyticsConsent";
@@ -45,7 +55,11 @@ export function PublicLayout({ children }: { children: ReactNode }) {
         }`}
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-6">
-          <Link to="/" className="flex items-center gap-3 min-w-0 group" aria-label="Laxman Kumar home">
+          <Link
+            to="/"
+            className="flex items-center gap-3 min-w-0 group"
+            aria-label="Laxman Kumar home"
+          >
             <img
               src={assets?.insight_room_logo_url || DEFAULT_INSIGHT_ROOM_LOGO_URL}
               alt="The Insight Room Writes"
@@ -59,13 +73,16 @@ export function PublicLayout({ children }: { children: ReactNode }) {
 
           <nav className="hidden lg:flex items-center gap-7" aria-label="Primary navigation">
             {NAV_ITEMS.map((item) => {
-              const active = pathname === item.to || (item.to !== "/" && pathname.startsWith(item.to));
+              const active =
+                pathname === item.to || (item.to !== "/" && pathname.startsWith(item.to));
               return (
                 <Link
                   key={item.to}
                   to={item.to}
                   className={`text-xs uppercase tracking-[0.16em] transition-colors ${
-                    active ? "text-primary font-medium" : "text-muted-foreground hover:text-foreground"
+                    active
+                      ? "text-primary font-medium"
+                      : "text-muted-foreground hover:text-foreground"
                   }`}
                 >
                   {item.label}
@@ -146,13 +163,22 @@ export function PublicLayout({ children }: { children: ReactNode }) {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
             <div className="space-y-4">
-              <Link to="/" className="flex items-center gap-3 font-serif text-2xl tracking-[0.12em] font-semibold text-foreground">
-                <img src={assets?.insight_room_logo_url || DEFAULT_INSIGHT_ROOM_LOGO_URL} alt="The Insight Room Writes" className="h-16 w-16 rounded-sm object-contain bg-black border border-primary/40" loading="lazy" />
+              <Link
+                to="/"
+                className="flex items-center gap-3 font-serif text-2xl tracking-[0.12em] font-semibold text-foreground"
+              >
+                <img
+                  src={assets?.insight_room_logo_url || DEFAULT_INSIGHT_ROOM_LOGO_URL}
+                  alt="The Insight Room Writes"
+                  className="h-16 w-16 rounded-sm object-contain bg-black border border-primary/40"
+                  loading="lazy"
+                />
                 <span>LAXMAN KUMAR</span>
               </Link>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Author of <em className="text-foreground">21 Ke Baad Kya?</em>, youth-focused creator, and founder of
-                The Insight Room Writes. One Thought Can Change a Thousand Lives.
+                Author of <em className="text-foreground">21 Ke Baad Kya?</em>, youth-focused
+                creator, and founder of The Insight Room Writes. One Thought Can Change a Thousand
+                Lives.
               </p>
               <div className="flex items-center gap-3 pt-2">
                 <a
@@ -215,7 +241,9 @@ export function PublicLayout({ children }: { children: ReactNode }) {
             </div>
 
             <div>
-              <h3 className="font-sans text-xs uppercase tracking-[0.2em] text-primary font-semibold mb-5">Legal</h3>
+              <h3 className="font-sans text-xs uppercase tracking-[0.2em] text-primary font-semibold mb-5">
+                Legal
+              </h3>
               <ul className="space-y-3 text-sm text-muted-foreground">
                 <li>
                   <Link to="/privacy-policy" className="hover:text-foreground transition-colors">
@@ -235,11 +263,6 @@ export function PublicLayout({ children }: { children: ReactNode }) {
                 <li>
                   <Link to="/cookie-policy" className="hover:text-foreground transition-colors">
                     Cookie Policy
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/admin/login" className="hover:text-foreground transition-colors text-xs opacity-70">
-                    Admin Portal
                   </Link>
                 </li>
               </ul>
@@ -298,7 +321,9 @@ export function PublicLayout({ children }: { children: ReactNode }) {
         className="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-card border border-primary/40 text-foreground shadow-xl shadow-background/80 hover:border-primary hover:bg-primary hover:text-primary-foreground transition-all duration-200"
       >
         <MessageCircle className="w-5 h-5" />
-        <span className="hidden sm:inline text-xs font-semibold uppercase tracking-[0.14em]">WhatsApp</span>
+        <span className="hidden sm:inline text-xs font-semibold uppercase tracking-[0.14em]">
+          WhatsApp
+        </span>
       </a>
     </div>
   );
